@@ -1,0 +1,7 @@
+.env
+.venv/
+.DS_Store
+data/raw/*.tmp
+__pycache__/
+.ipynb_checkpoints/
+*.rtf
