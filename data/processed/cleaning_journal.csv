@@ -1,0 +1,7 @@
+step,rows_before,rows_after,rows_removed,decision
+01_convert_types,500,500,0,first_publish_year и edition_count -> числовой тип; title и author_name -> string.
+02_drop_exact_duplicates,500,487,13,Удалены полные копии строк; разные издания с одинаковым названием сохранены.
+03_drop_impossible_values,487,487,0,"Удалены строки с годом вне [1800, 2030] или edition_count < 1."
+04_handle_missing,487,487,0,Добавлены флаги year_missing и author_missing; значения не импутированы.
+05_add_derived_features,487,487,0,Добавлены year_group (до/после 1865) и has_multiple_editions (edition_count > 1).
+06_validate,487,487,0,"Пройдены assert: непустой результат, title заполнен, edition_count >= 1, год в диапазоне, сохранено >50% строк."
