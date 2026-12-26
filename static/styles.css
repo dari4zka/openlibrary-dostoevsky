@@ -1,0 +1,6 @@
+body { font-family: -apple-system, sans-serif; margin: 2rem; color: #222; }
+.layout { display: flex; gap: 2rem; align-items: flex-start; }
+.controls a { display: block; margin: 0.5rem 0; padding: 0.5rem 1rem; background: #eee; text-decoration: none; color: #222; border-radius: 4px; }
+.controls a.active { background: #0066cc; color: white; }
+img { max-width: 700px; }
+.source { color: #666; font-size: 0.9rem; margin-top: 2rem; }

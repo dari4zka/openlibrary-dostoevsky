@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>{{ page_title }}</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <h1>{{ page_title }}</h1>
+  <p>{{ page_subtitle }}</p>
+  <div class="layout">
+    <img src="{{ chart_url }}" alt="График">
+    <div class="controls">
+      <h2>{{ filter_label }}</h2>
+      {% for value, label in filter_options.items() %}
+        <a href="/?filter={{ value }}" class="{% if value == selected %}active{% endif %}">{{ label }}</a>
+      {% endfor %}
+      <p>Текущий срез: {{ selected_label }}</p>
+    </div>
+  </div>
+  <p class="source">{{ source_note }}</p>
+</body>
+</html>
